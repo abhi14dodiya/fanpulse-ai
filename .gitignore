@@ -2,3 +2,10 @@ node_modules
 dist
 .vscode/*.log
 .DS_Store
+
+.env
+fanpulse-deploy.zip
+dist/
+*.tsbuildinfo
+*.js
+*.d.ts
